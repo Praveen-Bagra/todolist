@@ -1,0 +1,4 @@
+.localized
+__pycache__
+htmlcov/
+.coverage
